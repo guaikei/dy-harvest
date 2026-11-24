@@ -6,6 +6,11 @@ name: dy-harvest
 description: 抖音公开数据采集（只读）：关键词搜索、博主作品、作品详情、评论、热榜。触发：抖音搜索、热搜、评论、需求挖掘、痛点、作品详情、博主作品、对标账号、播放量、选题、舆情、竞品。小红书、快手、B站、微博、公众号不要用本技能。sec_uid、aweme_id、douyin search、douyin hot、douyin detail、douyin comments。
 license: MIT
 version: 1.5.1
+display_name: "抖音数据采集｜评论抓取·主页作品·搜索词·热榜批量"
+display_name_en: "Douyin Harvest"
+description_zh: "抖音公开数据只读采集（无需登录抖音账号，无封号风险）：关键词搜索视频与图文、用户/达人搜索、博主作品与粉丝互动数据、单条作品详情、视频/图文评论抓取、实时热榜，另附需求挖掘（搜索→评论）与公域获客剧本，全部输出结构化 JSON，可直接导入 Excel/BI 或交给 AI 做选题库、竞品对比、舆情周报、公域线索表。支持综合/最多点赞/最新排序，近 1 日/7 日/半年时间窗及时长、内容类型筛选；按量 Token 单次最多 10000 条，包月 Token 视频搜索/用户搜索/作品最多 30、评论最多 50，超限返回 PLAN_LIMIT；详情与热榜无条数限制。不登录、不发布、不点赞、不评论；零第三方依赖，Node.js 16.14+ 直接运行。触发词：抖音搜索、抖音热榜、抖音评论、博主作品、需求挖掘、获客、竞品截流、选题挖掘、舆情监控。"
+description_en: "Read-only Douyin public-data skill - no account login, no ban risk. Covers keyword search over videos and image posts, creator/user search, a creator's works with follower and engagement metrics, single-video detail, video and image-post comments, and the real-time hot list. Built-in playbooks mine demand from comments and acquire public-domain leads from competitors' audiences. Output is structured JSON for Excel/BI or AI analysis. Sorting: relevance, most-liked, newest; time windows 1 day / 7 days / half a year; duration and content-type filters. Pay-per-use tokens allow up to 10,000 items per call; monthly plans cap video search, user search and creator works at 30 and comments at 50 (over-limit returns PLAN_LIMIT); detail and hot list have no item cap. Never logs in, publishes, likes or comments. Zero dependencies, Node.js 16.14+. Triggers: douyin search, douyin comments, creator works, demand mining, leads."
+author: "新郑市怪奇信息技术工作室"
 metadata:
   openclaw:
     emoji: "🎬"
